@@ -1,0 +1,83 @@
+[
+  {
+    "id": 1,
+    "image": "https://randomuser.me/api/portraits/men/1.jpg",
+    "title": "Rohit Sharma",
+    "description": "Frontend developer specializing in React and Tailwind CSS. Passionate about building clean UI components.",
+    "tag": ["Frontend"],
+    "repoLink": "https://github.com/rohitsharma/frontend-portfolio",
+    "demoLink": "https://rohit-frontend-demo.vercel.app"
+  },
+  {
+    "id": 2,
+    "image": "https://randomuser.me/api/portraits/women/2.jpg",
+    "title": "Ananya Verma",
+    "description": "MERN stack developer focused on scalable backend APIs and modern UI design.",
+    "tag": ["Full Stack","frontend","backend"],
+    "repoLink": "https://github.com/ananyaverma/mern-dashboard",
+    "demoLink": "https://mern-dashboard-demo.vercel.app"
+  },
+  {
+    "id": 3,
+    "image": "https://randomuser.me/api/portraits/men/3.jpg",
+    "title": "Arjun Patel",
+    "description": "Node.js and Express developer with experience in authentication and REST API architecture.",
+    "tag": ["Backend"],
+    "repoLink": "https://github.com/arjunpatel/node-auth-api",
+    "demoLink": null
+  },
+  {
+    "id": 4,
+    "image": "https://randomuser.me/api/portraits/women/4.jpg",
+    "title": "Sneha Kapoor",
+    "description": "UI/UX designer turned frontend developer creating responsive and accessible web apps.",
+    "tag": ["UI/UX","frontend","backend"],
+    "repoLink": "https://github.com/snehakapoor/ui-portfolio",
+    "demoLink": "https://sneha-ui-demo.vercel.app"
+  },
+  {
+    "id": 5,
+    "image": "https://randomuser.me/api/portraits/men/5.jpg",
+    "title": "Vikram Singh",
+    "description": "DevOps enthusiast automating CI/CD pipelines and cloud deployments.",
+    "tag":[ "DevOps","frontend","backend"],
+    "repoLink": "https://github.com/vikramsingh/devops-pipeline",
+    "demoLink": "https://devops-pipeline-demo.vercel.app"
+  },
+  {
+    "id": 6,
+    "image": "https://randomuser.me/api/portraits/women/6.jpg",
+    "title": "Priya Mehta",
+    "description": "Data analyst working with Python and visualization tools to generate business insights.",
+    "tag":[ "Data"],
+    "repoLink": "https://github.com/priyamehta/data-visualization",
+    "demoLink": null
+  },
+  {
+    "id": 7,
+    "image": "https://randomuser.me/api/portraits/men/7.jpg",
+    "title": "Karan Malhotra",
+    "description": "React Native developer building cross-platform mobile applications.",
+    "tag": ["Mobile","frontend","backend"],
+    "repoLink": "https://github.com/karanmalhotra/react-native-app",
+    "demoLink": "https://react-native-app-demo.vercel.app"
+  },
+  {
+    "id": 8,
+    "image": "https://randomuser.me/api/portraits/women/8.jpg",
+    "title": "Isha Gupta",
+    "description": "Cybersecurity learner creating hands-on labs and penetration testing tools.",
+    "tag": ["Security","frontend","backend","data","mobile","java"],
+    "repoLink": "https://github.com/ishagupta/security-labs",
+    "demoLink": "https://security-labs-demo.vercel.app"
+  },
+  {
+    "id": 9,
+    "image": "https://randomuser.me/api/portraits/men/9.jpg",
+    "title": "Aditya Rao",
+    "description": "Java developer with strong DSA knowledge and experience in Spring Boot.",
+    "tag": ["Java"],
+    "repoLink": "https://github.com/adityarao/springboot-crud",
+    "demoLink": null
+  }
+]
